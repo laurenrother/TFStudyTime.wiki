@@ -1,5 +1,7 @@
 # Windows
 
+*This guide has been tested on Windows 10*
+
 1. [Download](https://www.terraform.io/downloads.html) and install Terraform Windows 64-bit.
 2. Unarchive the downloaded zip file (you should be able to do this by double-clicking it).
 3. Navigate to `C:\`, and create a terraform folder. Change into your Terraform directory (`C:\terraform`), and copy the files from the downloaded zip into it.
